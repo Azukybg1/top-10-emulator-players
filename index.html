@@ -76,7 +76,7 @@ h1 span{background:linear-gradient(180deg,#fff 5%,#ffc2cc 35%,#ff3355 70%,#ff6a0
 
 <script>
 const mobile=["Huzu","Player","Beta","Oshapika","Yash","ThunderBG","Rishi","KillerNC","Kairo","Hela"];
-const emu=["AzukyBG","Benykz","Polska","SanoManjiro","Fredd","Phoenix","Mihan","Martin","Killer","Frenzy"];
+const emu=["AzukyBG","Benykz","Polska","Fredd","SanoManjiro","Phoenix","Mihan","zGogetto","Martin","Killer","Frenzy","Anfal","SailorBG"];
 function render(list,id){let html="";list.forEach((n,i)=>{let r=i+1;let icon=r==1?'👑':r==2?'✦':r==3?'✧':'';html+=`<div class="row${r<=3?' top':''}"><div class="rank">${r}</div><div class="name">T${r} • ${n}</div><div class="tag">${icon} TOP ${r}</div></div>`});document.getElementById(id).innerHTML=html}
 render(mobile,'mobile');render(emu,'emu');
 function showTab(id,el){document.querySelectorAll('.list').forEach(l=>l.classList.remove('active'));document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));document.getElementById(id).classList.add('active');el.classList.add('active')}
